@@ -29,7 +29,7 @@ This project is developed as a **personal/academic project** to demonstrate conc
 
 ## 🧑‍💻 Tech Stack
 
-* **Programming Language:** Java
+* **Frontend:** HTML5, CSS3, JavaScript, React.js 
 * **Backend:** Core Java / Java OOP concepts
 * **Database:** (MySQL / File-based storage – if applicable)
 * **Version Control:** Git & GitHub
